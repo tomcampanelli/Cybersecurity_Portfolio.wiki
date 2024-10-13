@@ -7,7 +7,7 @@
 * Passive footprinting
 * Vulnerability management
 
-# Check for commonly open ports that pose as a security risk.
+# Check for commonly open ports that pose as a security risk
 
 First, we can check to see if the port for HTTP is closed using the `nmap -p 80 127.0.0.1` command.
 
