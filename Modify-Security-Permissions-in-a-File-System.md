@@ -7,11 +7,11 @@
 
 # Creating the directory
 
-The first step is to create a new child directory called "ePortfolio" in our "Documents" folder. To do this, we can navigate to the "Documents" folder using the 'cd Documents' command. Then create the child directory using the 'mkdir ePortfolio' command.
+The first step is to create a new child directory called "ePortfolio" in our "Documents" folder. To do this, we can navigate to the "Documents" folder using the `cd Documents` command. Then create the child directory using the `mkdir ePortfolio` command.
 
 ![chmod 1](https://github.com/user-attachments/assets/65cfa026-f62e-4b0f-ba0d-55f56bd32b68)
 
-Using the 'ls -al' command, we can verify the directory has been created successfully. Additionally, we see the default permissions of **rwxrwxr-x** have been applied. This tells us that users and groups have read, write, and execute rights, and owners have read and execute rights.
+Using the `ls -al` command, we can verify the directory has been created successfully. Additionally, we see the default permissions of **rwxrwxr-x** have been applied. This tells us that users and groups have read, write, and execute rights, and owners have read and execute rights.
 
 ![chmod 2](https://github.com/user-attachments/assets/75c90b9a-d073-4c10-aeb2-8e0a13d4a956)
 
@@ -19,15 +19,15 @@ Using the 'ls -al' command, we can verify the directory has been created success
 
 In this scenario, it has been determined that the newly created directory should have the following permissions applied:
 
-**Users:** read-only rights
-**Groups:** read-only rights
-**Owners:** read, write, and execute rights
+* **Users:** read-only rights
+* **Groups:** read-only rights
+* **Owners:** read, write, and execute rights
 
 To modify the directory's permissions, the following commands are used:
 
-* chmod u-wx ePortfolio
-* chmod g-wx ePortfolio
-* chmod o+w ePortfolio
+* `chmod u-wx ePortfolio`
+* `chmod g-wx ePortfolio`
+* `chmod o+w ePortfolio`
 
 ![chmod 3](https://github.com/user-attachments/assets/42539a83-3e98-438f-90c0-0961abfe0eb6)
 
@@ -37,7 +37,7 @@ To modify the directory's permissions, the following commands are used:
 
 # Verify correct permissions are set
 
-Now that we have modified the security permissions, it is a good idea to verify the changes have been applied correctly. To do so, we can use the 'ls -al' command.
+Now that we have modified the security permissions, it is a good idea to verify the changes have been applied correctly. To do so, we can use the `ls -al` command.
 
 ![chmod 6](https://github.com/user-attachments/assets/bca24717-e455-47f4-a99e-ea47fd3b0ef9)
 
